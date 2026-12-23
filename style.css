@@ -1,0 +1,11 @@
+h1{
+	color: red;
+}
+.class {
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+}
+body {
+  background-color: lightgray;
+}
